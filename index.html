@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Progress Bar</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body class="bg-white">
+    <!-- Header -->
+    <header class="border-b py-4 text-center font-semibold text-lg">
+      Progress Bar
+    </header>
+
+    <!-- Progress Container -->
+    <div class="mt-8 px-24">
+      <div class="h-2 bg-gray-200 overflow-hidden">
+        <div id="progress" class="h-full bg-indigo-600 transition-all"></div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="flex justify-center gap-6 mt-8">
+        <button
+          id="startBtn"
+          class="px-20 py-2 bg-blue-600 text-white rounded disabled:opacity-50"
+        >
+          Start
+        </button>
+
+        <button
+          id="stopBtn"
+          class="px-20 py-2 bg-gray-200 text-gray-400 rounded cursor-not-allowed"
+          disabled
+        >
+          Stop
+        </button>
+
+        <button id="resetBtn" class="px-20 py-2 bg-blue-600 text-white rounded">
+          Reset
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
